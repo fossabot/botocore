@@ -1,3 +1,5 @@
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fiofbd%2Fbotocore.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fiofbd%2Fbotocore?ref=badge_shield)
+
 botocore
 ========
 
@@ -119,3 +121,6 @@ More Resources
 * `NOTICE <https://github.com/boto/botocore/blob/develop/NOTICE>`__
 * `Changelog <https://github.com/boto/botocore/blob/develop/CHANGELOG.rst>`__
 * `License <https://github.com/boto/botocore/blob/develop/LICENSE.txt>`__
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fiofbd%2Fbotocore.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fiofbd%2Fbotocore?ref=badge_large)
